@@ -1,10 +1,4 @@
 # StableGuard
-```
-
-Note on Testnet Choice
-Due to time constraints and persistent difficulties in obtaining testnet tokens for Xlayer (despite repeated efforts to contact the team), we have deployed StableGuard on Arc Testnet for this demo. The Xlayer deployment remains under active development, and StableGuard is designed as a multichain CCTP agent—once Xlayer is fully accessible, we will extend the deployment to include it alongside other chains.
-
-```
 **Uniswap v4 Hook LP-Protection ASP — built for the OKX.AI Genesis Hackathon**
 
 StableGuard protects uniswap pools from impermanent loss and inventory skew during agent-driven, yield-seeking trading. The dynamic fee curve is the product: fees stay low while the pool is calm, and rise automatically as the hook actively defends it. A circuit breaker blocks trades that would push the pool past a safe skew threshold. A lightweight off-chain API exposes this protection status so other agents can check a pool's live risk before routing a swap through it gated via x402 payment.
@@ -47,13 +41,17 @@ The dynamic fee curve is the product: low fee when calm, higher fee when the hoo
 | Deployment | X Layer (contracts) + Render (API) | Foundry, Docker |
 
 
-| Component | Address / Link | Description |
-|-----------|---------------|-------------|
-| **StableGuard Hook** | [`0x0B46218C3FA54CC0f1E058016bc4a1f51DCB40C0`](https://testnet.arcscan.app/address/0x0B46218C3FA54CC0f1E058016bc4a1f51DCB40C0) | Core hook contract implementing the StableGuard logic |
-| **PoolManager** | [`0x74efFA1DfA6582e835917cDA5c4932a5dd0e5295`](https://testnet.arcscan.app/address/0x74efFA1DfA6582e835917cDA5c4932a5dd0e5295) | Uniswap V4 PoolManager instance managing the pool |
-| **MOCK_USDX** | [`0xfE99b51a3D62363e2C55cc229351997d4771e08a`](https://testnet.arcscan.app/address/0xfE99b51a3D62363e2C55cc229351997d4771e08a) | Mock USDX token contract |
-| **MOCK_USDY** | [`0xCD4C3F60FcdeAB580b74A366c31e449716e20Cc9`](https://testnet.arcscan.app/address/0xCD4C3F60FcdeAB580b74A366c31e449716e20Cc9) | Mock USDY token contract |
-| **Pool ID** | `0xb6734893c2e5094909ae79428a84e29be959cf7008f30dc4620073b3c5924d91` | Unique identifier for the deployed pool |
+## Deployed Contracts (X Layer Testnet)
+
+| Component            | Address                                                              | Description                                                                        |
+| -------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| **StableGuard Hook** | `0x49a588C68B4B432c2fCCac679B9e56A0736a00c0`                         | Core hook contract implementing the StableGuard dynamic fee logic.                 |
+| **PoolManager**      | `0x40A25275601f0f0e974fC6a7DF72F37a21a58628`                         | Uniswap v4 PoolManager instance responsible for managing pools and hook execution. |
+| **MOCK_USDX**        | `0x7eaac467ECe427E6FAb1B08e51B38791CBef8269`                         | Mock USDX stablecoin used for the StableGuard demo pool.                           |
+| **MOCK_USDY**        | `0x04be1A75453599E38827d414B0c9545D69546B9A`                         | Mock USDY stablecoin used for the StableGuard demo pool.                           |
+| **Pool ID**          | `0x98e45b263638a10464305b844fc225c75448f1be70fab0f80ba24720681f788b` | Unique identifier of the initialized StableGuard liquidity pool.                   |
+| **Network**          | **X Layer Testnet**                                                  | Chain ID: **195**                                                                  |
+| **RPC Endpoint**     | `https://testrpc.xlayer.tech`                                        | Public RPC endpoint for the X Layer Testnet.                                       |
 | **Web Interface** | [stableguard-r2fz.onrender.com](https://stableguard-r2fz.onrender.com) | Frontend application for interacting with StableGuard |
 
 
@@ -116,4 +114,4 @@ Built and submitted for the **OKX.AI Genesis Hackathon**  as a free Agent-to-MCP
 
 ## License
 
-MIT
+MIT.
