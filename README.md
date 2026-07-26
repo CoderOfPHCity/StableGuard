@@ -53,7 +53,7 @@ The dynamic fee curve is the product: low fee when calm, higher fee when the hoo
 | **Network**          | **X Layer Testnet**                                                  | Chain ID: **195**                                                                  |
 | **RPC Endpoint**     | `https://testrpc.xlayer.tech`                                        | Public RPC endpoint for the X Layer Testnet.                                       |
 | **Web Interface** | [stableguard-r2fz.onrender.com](https://stableguard-r2fz.onrender.com) | Frontend application for interacting with StableGuard |
-
+https://www.oklink.com/x-layer-testnet/address/0x40a25275601f0f0e974fc6a7df72f37a21a58628
 
 
 
